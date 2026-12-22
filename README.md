@@ -1,4 +1,9 @@
-# React + Vite
+# Student Dashboard
+
+A React lab project built with Vite.
+It displays a student count and cards with names, IDs, avatars, GPAs, majors and courses.
+
+## React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
