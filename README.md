@@ -3,6 +3,10 @@
 A React lab project built with Vite.
 It displays a student count and cards with names, IDs, avatars, GPAs, majors and courses.
 
+[![One student card component becomes a full dashboard of four cards.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 ## React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
